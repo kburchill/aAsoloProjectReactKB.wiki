@@ -16,9 +16,10 @@ Users can search through their current and previous bookings.
 - b. be able to check availability over a set of dates
 - c. be able to reserve a campsite if available for set dates
 - d. be able to write a review if they have previously camped at the specific spot.
+- e. be able to read reviews of selected campsite
 
 ## 4. Bookings
-- a. be able to create view current bookings
+- a. be able to view current bookings
 - b. be able to cancel current booking
 - c. be able to change dates of current booking if dates are available
 
