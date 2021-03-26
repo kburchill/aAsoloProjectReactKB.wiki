@@ -2,14 +2,14 @@ pupCamp is a website to help users find available campsites that are dog-friendl
 It will allow users to search, book, cancel bookings, and add reviews to campsites.
 Users can search through their current and previous bookings. 
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. Hosting on Heroku
+
+## 2. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
 - Users can't use certain features without logging in (bookings, writing reviews).
 - Logged in users are directed to their current bookings page.
 - Logged out users are directed to a sign up page.
-
-## 2. Hosting on Heroku
 
 ## 3. Search
 - a. be able to search certain parks and see nearby campsites
