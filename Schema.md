@@ -1,0 +1,1 @@
+https://drawsql.app/app-academy-27/diagrams/pupcamp
