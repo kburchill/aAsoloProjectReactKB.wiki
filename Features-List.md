@@ -23,7 +23,10 @@ Users can search through their current and previous bookings.
 - b. be able to cancel current booking
 - c. be able to change dates of current booking if dates are available
 
-## 5. Production README
+## 5. Bonus
+- a. Google map functionality for searching campsites
+- b. User profiles
+## 6. Production README
 - Brief explanation of what the app is and does.
 - How to start development environment
 - Technologies used
